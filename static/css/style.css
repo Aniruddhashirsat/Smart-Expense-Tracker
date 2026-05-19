@@ -1,0 +1,12 @@
+body {
+  background: #f4f7fc;
+}
+.card {
+  border: none;
+}
+.top-4 {
+  top: 1rem;
+}
+.navbar-brand {
+  font-weight: 700;
+}

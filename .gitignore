@@ -1,0 +1,59 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+
+# Pyenv
+.python-version
+
+# dotenv
+.env
+.env.*
+
+# Flask instance folder
+instance/
+
+# Database files
+*.db
+*.sqlite3
+
+# PyCharm / VS Code
+.idea/
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# GitHub build artifacts
+.github/
+
+# Static asset caches
+.webassets-cache/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+*.pyd
